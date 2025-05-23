@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment</title>
+    <link rel="stylesheet" href="./css/ask_Doctor.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="icon">
+        <a href="index.html" class="home-icon" title="Home">
+            <i class="fa-solid fa-house"></i>
+        </a>
+    </div>
+    <div class="container">
+        <h2>Book an Appointment</h2>
+        <div class="doctor-list">
+            <div class="doctor-container">
+                <div class="doctor">
+                    <span>Dr. Amit Sharma</span>
+                    <button onclick="showAppointment(event, 'app1')">Appointment</button>
+                </div>
+                <div id="app1" class="appointment">
+                    <input type="date" id="date1" min="">
+                    <input type="time" id="time1">
+                    <button onclick="confirmAppointment('Dr. Amit Sharma', 'date1', 'time1')">Done</button>
+                </div>
+            </div>
+            <div class="doctor-container">
+                <div class="doctor">
+                    <span>Dr. Neha Verma</span>
+                    <button onclick="showAppointment(event, 'app2')">Appointment</button>
+                </div>
+                <div id="app2" class="appointment">
+                    <input type="date" id="date2" min="">
+                    <input type="time" id="time2">
+                    <button onclick="confirmAppointment('Dr. Neha Verma', 'date2', 'time2')">Done</button>
+                </div>
+            </div>
+            <div class="doctor-container">
+                <div class="doctor">
+                    <span>Dr. Rajesh Kumar</span>
+                    <button onclick="showAppointment(event, 'app3')">Appointment</button>
+                </div>
+                <div id="app3" class="appointment">
+                    <input type="date" id="date3" min="">
+                    <input type="time" id="time3">
+                    <button onclick="confirmAppointment('Dr. Rajesh Kumar', 'date3', 'time3')">Done</button>
+                </div>
+            </div>
+            <div class="doctor-container">
+                <div class="doctor">
+                    <span>Dr. Priya Singh</span>
+                    <button onclick="showAppointment(event, 'app4')">Appointment</button>
+                </div>
+                <div id="app4" class="appointment">
+                    <input type="date" id="date4" min="">
+                    <input type="time" id="time4">
+                    <button onclick="confirmAppointment('Dr. Priya Singh', 'date4', 'time4')">Done</button>
+                </div>
+            </div>
+            <div class="doctor-container">
+                <div class="doctor">
+                    <span>Dr. Rohan Mehta</span>
+                    <button onclick="showAppointment(event, 'app5')">Appointment</button>
+                </div>
+                <div id="app5" class="appointment">
+                    <input type="date" id="date5" min="">
+                    <input type="time" id="time5">
+                    <button onclick="confirmAppointment('Dr. Rohan Mehta', 'date5', 'time5')">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup Message -->
+    <div id="popup" class="popup">
+        <p id="popup-message"></p>
+        <button onclick="closePopup()">OK</button>
+    </div>
+
+    <script src="./js/ask_Doctor.js"></script>
+</body>
+</html>

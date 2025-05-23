@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            height: 100vh;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+            margin: 0;
+        }
+        .sidebar {
+            width: 200px;
+            background: white;
+            padding: 20px;
+            box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        button {
+            padding: 15px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            width: 100%;
+        }
+        .user-btn {
+            background: #ff7675;
+            color: white;
+        }
+        .doctor-btn {
+            background: #74b9ff;
+            color: white;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+        .content {
+            flex-grow: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 24px;
+            color: white;
+            flex-direction: column;
+        }
+        .hidden {
+            display: none;
+        }
+        .doctor-list button {
+            background: #d63031;
+            color: white;
+            margin-left: 10px;
+            padding: 5px 10px;
+        }
+        .user-list, .doctor-list {
+            list-style: none;
+            padding: 0;
+        }
+        .user-list li, .doctor-list li {
+            margin: 10px 0;
+            background: white;
+            padding: 10px;
+            color: black;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <button class="user-btn" onclick="showUsers()">User</button>
+        <button class="doctor-btn" onclick="showDoctors()">Doctor</button>
+    </div>
+    <div class="content">
+        <h2>Welcome to Admin Dashboard</h2>
+        <div id="user-section" class="hidden">
+            <h3>Total Users: 50</h3>
+            <ul class="user-list">
+                <li>User 1 - Login: 01/03/2025, Logout: 01/03/2025</li>
+                <li>User 2 - Login: 02/03/2025, Logout: 02/03/2025</li>
+                <li>User 3 - Login: 03/03/2025, Logout: 03/03/2025</li>
+            </ul>
+        </div>
+        <div id="doctor-section" class="hidden">
+            <h3>Total Doctors: 10</h3>
+            <ul class="doctor-list">
+                <li>Doctor 1 <button onclick="updateDoctor(1)">Update</button> <button onclick="deleteDoctor(1)">Delete</button></li>
+                <li>Doctor 2 <button onclick="updateDoctor(2)">Update</button> <button onclick="deleteDoctor(2)">Delete</button></li>
+            </ul>
+        </div>
+    </div>
+    <script>
+        function showUsers() {
+            document.getElementById('user-section').classList.remove('hidden');
+            document.getElementById('doctor-section').classList.add('hidden');
+        }
+        function showDoctors() {
+            document.getElementById('doctor-section').classList.remove('hidden');
+            document.getElementById('user-section').classList.add('hidden');
+        }
+        function updateDoctor(id) {
+            alert('Update functionality for Doctor ' + id);
+        }
+        function deleteDoctor(id) {
+            alert('Doctor ' + id + ' deleted');
+        }
+    </script>
+</body>
+</html>

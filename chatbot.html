@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediBot</title>
+    <link rel="stylesheet" href="./css/chatbot.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="chat-container">
+        <div class="ai-chat-box">
+            <img src="./img/logo.png" id="aiImage" width="50">
+            <div class="ai-chat-area">
+                Hello! Welcome to HerHealth support. How can I help you?
+            </div>        
+        </div>
+    </div>
+
+    <div class="prompt-area">
+        <input type="text" id="prompt" placeholder="Message...">
+        
+        <button id="image">
+            <i class="ri-folder-image-line"></i>
+            <input type="file" accept="image/*" hidden>
+        </button>
+
+        <button id="submit">
+            <i class="ri-arrow-up-line"></i>
+        </button>
+    </div>
+
+    <script src="./js/chatbot.js"></script>
+</body>
+</html>
