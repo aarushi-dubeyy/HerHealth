@@ -23,6 +23,10 @@ const db = mysql.createConnection({
     password: "1234", // Add your MySQL password
     database: "herhealth"
 });
+app.get("/", (req, res) => {
+    res.send("HerHealth backend is live!");
+});
+
 db.connect((err) => {
     if (err) {
         console.error("❌ Database connection failed:", err);
